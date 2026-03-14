@@ -1,0 +1,14 @@
+방법 2: 터미널 사용
+터미널에 아래 명령어 입력
+git init
+git add .
+git commit -m "Initial commit"
+GitHub에서 새 저장소 만들기
+
+Create repository 클릭
+.gitignore는 선택, README는 선택하지 말 것
+GitHub 저장소 주소를 복사해서 터미널에 붙여넣기
+
+git remote add origin https://github.com/사용자이름/저장소이름.git
+git branch -M main
+git push -u origin main
